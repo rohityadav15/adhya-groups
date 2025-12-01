@@ -8,9 +8,9 @@ const Footer = () => {
   return (
     <Box
       sx={{
-        height: "10%",
-        width: isDesktop ? "100%" : "80%",
-        backgroundColor: "black",
+        // height: "10%",
+        // width: isDesktop ? "100%" : "80%",
+        // backgroundColor: "black",
         position: "fixed",
         bottom: 0,
         left: 0,
